@@ -1,0 +1,23 @@
+# build / deps
+node_modules/
+dist/
+.pio/
+__pycache__/
+*.pyc
+
+# backups and local state
+*.bak
+*.bak-*
+mocap/api/mocap-state.*.json
+mocap/api/link-drone.txt
+
+# recordings and logs (large, kept out of git)
+mocap/api/calib_points/
+mocap/api/floor_rec/
+mocap/api/sync_rec/
+*.bin
+*.ulg
+*.tlog
+*.pkl
+flight_logs/
+calib_images*/

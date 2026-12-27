@@ -1,0 +1,4 @@
+2026-12-26 19:51 {"LOIT_SPEED_MS": [0.5, 1.0], "PILOT_SPD_UP": [0.5, 1.0], "PILOT_SPD_DN": [0.5, 1.0], "THR_DZ": [160.0, 100]}  (old, new)
+2026-12-26 19:57 {"RC1_DZ": [60.0, 40], "RC2_DZ": [60.0, 40], "RC4_DZ": [60.0, 80]}  (old, new)
+2026-12-26 20:16 {"FENCE_ALT_MAX": [1.5, 2.0], "FENCE_MARGIN": [2.0, 1.0]}  (old, new)
+2026-12-26 23:28 drone2 (sysid 2) {"RC4_DZ": [80.0, 150]}  (old, new)
